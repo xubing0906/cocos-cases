@@ -1,0 +1,23 @@
+# Cocos Creator generated files and local editor state
+/library/
+/temp/
+/build/
+/profiles/
+/local/
+/node_modules/
+
+# Generated logs (including Cocos metadata for those logs)
+*.log
+*.log.meta
+
+# Local IDE and operating system files
+/.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+!.env.sample
