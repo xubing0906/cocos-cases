@@ -195,6 +195,9 @@
           },
           "xr": {
             "_value": false
+          },
+          "webassembly": {
+            "_value": true
           }
         },
         "flags": {
@@ -232,6 +235,7 @@
           "ui",
           "ui-skew",
           "video",
+          "webassembly",
           "websocket",
           "webview"
         ],
