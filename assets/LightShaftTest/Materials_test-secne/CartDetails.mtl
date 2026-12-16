@@ -1,6 +1,6 @@
 {
   "__type__": "cc.Material",
-  "_name": "standardSurface3",
+  "_name": "CartDetails",
   "_objFlags": 0,
   "__editorExtras__": {},
   "_native": "",
@@ -25,25 +25,25 @@
   ],
   "_props": [
     {
-      "albedoScale": 1,
       "mainColor": {
         "__type__": "cc.Color",
-        "r": 255,
-        "g": 217,
-        "b": 164,
+        "r": 202,
+        "g": 202,
+        "b": 202,
         "a": 255
       },
-      "metallic": 1,
-      "roughness": 0.25,
-      "specularIntensity": 0.5000120401382446,
-      "emissiveScale": 0,
+      "albedoScale": 1,
+      "metallic": 0,
+      "roughness": 0.8999999761581421,
+      "emissiveScale": 1,
       "emissive": {
         "__type__": "cc.Color",
-        "r": 255,
-        "g": 255,
-        "b": 255,
+        "r": 0,
+        "g": 0,
+        "b": 0,
         "a": 255
-      }
+      },
+      "alphaSource": 1
     }
   ]
 }

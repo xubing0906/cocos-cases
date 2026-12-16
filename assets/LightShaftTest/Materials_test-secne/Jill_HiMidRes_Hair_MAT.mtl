@@ -1,18 +1,16 @@
 {
   "__type__": "cc.Material",
-  "_name": "knight_rig:blinn1",
+  "_name": "Jill_HiMidRes_Hair_MAT",
   "_objFlags": 0,
   "__editorExtras__": {},
   "_native": "",
   "_effectAsset": {
-    "__uuid__": "f648964e-8d32-41fc-9ac9-7a1e714dd17b",
+    "__uuid__": "2ec11458-f855-4978-b14d-f3ed5cf697fa",
     "__expectedType__": "cc.EffectAsset"
   },
   "_techIdx": 0,
   "_defines": [
-    {
-      "DCC_APP_NAME": 5
-    }
+    {}
   ],
   "_states": [
     {
@@ -27,23 +25,16 @@
   ],
   "_props": [
     {
-      "albedoScale": 0.800000011920929,
       "mainColor": {
         "__type__": "cc.Color",
-        "r": 188,
-        "g": 188,
-        "b": 188,
+        "r": 255,
+        "g": 255,
+        "b": 255,
         "a": 255
       },
-      "specularFactor": 1,
-      "specularColor": {
-        "__type__": "cc.Color",
-        "r": 188,
-        "g": 188,
-        "b": 188,
-        "a": 255
-      },
-      "shininessExponent": 6.311790938168236,
+      "albedoScale": 1,
+      "metallic": 0,
+      "roughness": 0.7299559712409973,
       "emissiveScale": 1,
       "emissive": {
         "__type__": "cc.Color",
@@ -51,7 +42,8 @@
         "g": 0,
         "b": 0,
         "a": 255
-      }
+      },
+      "alphaSource": 1
     }
   ]
 }

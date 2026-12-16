@@ -177,6 +177,12 @@
           "marionette": {
             "_value": true
           },
+          "thermal": {
+            "_value": false
+          },
+          "thermal-auto": {
+            "_value": false
+          },
           "procedural-animation": {
             "_value": false
           },

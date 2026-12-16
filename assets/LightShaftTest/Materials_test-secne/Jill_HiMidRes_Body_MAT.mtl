@@ -1,6 +1,6 @@
 {
   "__type__": "cc.Material",
-  "_name": "standardSurface4",
+  "_name": "Jill_HiMidRes_Body_MAT",
   "_objFlags": 0,
   "__editorExtras__": {},
   "_native": "",
@@ -10,9 +10,7 @@
   },
   "_techIdx": 0,
   "_defines": [
-    {
-      "USE_ALBEDO_MAP": true
-    }
+    {}
   ],
   "_states": [
     {
@@ -27,29 +25,25 @@
   ],
   "_props": [
     {
-      "albedoScale": 1,
-      "mainTexture": {
-        "__uuid__": "c12c45f3-dca3-4d8a-8226-f0bebb48a791@d9330",
-        "__expectedType__": "cc.Texture2D"
-      },
       "mainColor": {
+        "__type__": "cc.Color",
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "albedoScale": 1,
+      "metallic": 0,
+      "roughness": 0.6356143951416016,
+      "emissiveScale": 1,
+      "emissive": {
         "__type__": "cc.Color",
         "r": 0,
         "g": 0,
         "b": 0,
         "a": 255
       },
-      "metallic": 0,
-      "roughness": 0.6000000238418579,
-      "specularIntensity": 0.5,
-      "emissiveScale": 0,
-      "emissive": {
-        "__type__": "cc.Color",
-        "r": 255,
-        "g": 255,
-        "b": 255,
-        "a": 255
-      }
+      "alphaSource": 1
     }
   ]
 }
