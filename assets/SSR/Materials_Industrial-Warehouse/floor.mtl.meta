@@ -1,9 +1,11 @@
 {
   "ver": "1.0.21",
   "importer": "material",
-  "imported": false,
+  "imported": true,
   "uuid": "7d9d04ad-2826-4e88-95e8-aa3da894d8bf",
-  "files": [],
+  "files": [
+    ".json"
+  ],
   "subMetas": {},
   "userData": {}
 }
